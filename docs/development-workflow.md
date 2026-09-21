@@ -23,4 +23,7 @@ Ollama / Gemma 4 в этот день **не** входят — home lab отд�
 3. Workspace commit с message вида
    `chore: bump tourism-backend to <sha>`.
 
-Не коммитить secrets. Не делать `git push` без явной просьбы.
+Не коммитить secrets. Не делать `git push` без явной просьбы. Исключение:
+работа над задачей трекера по
+[agent-tracker-workflow.md](agent-tracker-workflow.md), там пуш ветки с
+ключом задачи и создание MR разрешены.
