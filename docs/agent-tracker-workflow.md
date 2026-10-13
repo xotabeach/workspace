@@ -18,11 +18,20 @@ BACKEND-10» и подобное. Общие договорённости и л�
   затрагивает несколько репозиториев, ветка с одним и тем же именем
   создаётся в каждом.
 - Ветка называется ровно по ключу: `BACKEND-10`, без префиксов `feat/` и
-  описаний. Создаётся от свежего `main`:
+  описаний. Создаётся от свежей `gamma`:
 
 ```bash
-git fetch origin && git switch -c BACKEND-10 origin/main
+git fetch origin && git switch -c BACKEND-10 origin/gamma
 ```
+
+- **Ветки задач сливаются в `gamma`, а `gamma` в `main` пачкой** (решение
+  владельца 2026-10-13, в `tourism-backend` и `tourism-mobile`). На `gamma`
+  пайплайн быстрый: только ruff и проверка компиляции в бэкенде, в
+  приложении ничего тяжёлого. Полный пайплайн (тесты, сканеры, образ,
+  ручная выкатка) и зеркало на GitHub идут на `main`, один раз на пачку.
+  Пачку `gamma` в `main` сливают, когда владелец говорит выпускать или
+  выкатывать. До этого полный набор тестов прогоняется локально
+  (`scripts/test-with-db.sh`, `flutter test`), CI его на `gamma` не делает.
 
 - Одна задача, одна ветка, один MR. Чужие незакоммиченные правки в рабочем
   дереве в ветку не тащим: сначала смотрим `git status`.
@@ -39,11 +48,11 @@ git fetch origin && git switch -c BACKEND-10 origin/main
    [agent-handoff.md](agent-handoff.md) обязательны.
 4. **Закоммитить.** Сообщение по-английски, ключ задачи в конце заголовка:
    `fix: stop landscape rotation (FRONTEND-24)`.
-5. **Запушить ветку и создать MR** в `main` дочернего репозитория:
+5. **Запушить ветку и создать MR** в `gamma` дочернего репозитория:
 
 ```bash
 git push -u origin BACKEND-10
-glab mr create --source-branch BACKEND-10 --target-branch main \
+glab mr create --source-branch BACKEND-10 --target-branch gamma \
   --title "BACKEND-10: <название задачи по-английски>" \
   --description "<что сделано и как проверить, по-русски>" --yes
 ```
