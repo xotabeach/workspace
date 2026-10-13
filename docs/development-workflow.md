@@ -18,7 +18,11 @@ Ollama / Gemma 4 в этот день **не** входят — home lab отд�
 
 ## Commit order для cross-repo изменений
 
-1. Child repository MR → merge в `main`.
+1. Ветка задачи в `tourism-backend` и `tourism-mobile` создаётся от свежей
+   `gamma` (`git fetch origin && git switch -c BACKEND-10 origin/gamma`),
+   MR идёт в `gamma`. `gamma` сливается в `main` пачкой, когда выпускаем
+   версию или выкатываем бэкенд. В `tourism-platform` и `tourism-landing`
+   ветки от `main` и MR в `main`.
 2. Обновить submodule SHA в workspace.
 3. Workspace commit с message вида
    `chore: bump tourism-backend to <sha>`.
