@@ -18,11 +18,17 @@ BACKEND-10» и подобное. Общие договорённости и л�
   затрагивает несколько репозиториев, ветка с одним и тем же именем
   создаётся в каждом.
 - Ветка называется ровно по ключу: `BACKEND-10`, без префиксов `feat/` и
-  описаний. Создаётся от свежей `gamma`:
+  описаний. **Создаётся от свежей `gamma`, не от `main`**: сначала
+  `git fetch`, потом ветка от `origin/gamma`:
 
 ```bash
 git fetch origin && git switch -c BACKEND-10 origin/gamma
+# или отдельным рабочим деревом
+git fetch origin && git worktree add -b BACKEND-10 ../.worktrees/BACKEND-10 origin/gamma
 ```
+
+- Это для `tourism-backend` и `tourism-mobile`. В `tourism-landing`,
+  `tourism-platform` и суперпроекте ветки от `main` и MR в `main`.
 
 - **Ветки задач сливаются в `gamma`, а `gamma` в `main` пачкой** (решение
   владельца 2026-10-13, в `tourism-backend` и `tourism-mobile`). На `gamma`

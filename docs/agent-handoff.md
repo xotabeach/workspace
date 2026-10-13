@@ -52,7 +52,15 @@ SHA submodule отдельным коммитом `chore: bump <repo> to <sha>`.
 На `gamma` быстрый пайплайн, полный (тесты, сканеры, образ, ручная выкатка,
 зеркало GitHub) только на `main`. Раньше каждый MR в `main` запускал полный
 пайплайн, а раннер один: двадцать слияний подряд держали его занятым
-час. Подробно в [agent-tracker-workflow.md](agent-tracker-workflow.md).
+час.
+
+**Ветку задачи создавать от свежей `origin/gamma`, не от `main`:**
+`git fetch origin && git switch -c BACKEND-10 origin/gamma` (или
+`git worktree add -b BACKEND-10 ../.worktrees/BACKEND-10 origin/gamma`).
+Ветка от `main` потащит в MR чужую разницу или потеряет то, что уже лежит в
+`gamma`. Это касается `tourism-backend` и `tourism-mobile`. В
+`tourism-platform`, `tourism-landing` и суперпроекте ветки от `main`: их
+старые ветки `gamma` от июля брошены и отстают от `main`. Подробно в [agent-tracker-workflow.md](agent-tracker-workflow.md).
 
 ## Проверка перед коммитом
 
