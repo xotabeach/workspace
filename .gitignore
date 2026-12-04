@@ -6,3 +6,6 @@
 *.swp
 *.log
 .tmp-ref-frames/
+
+# Isolated agent worktrees contain local checkout metadata.
+.worktrees/
