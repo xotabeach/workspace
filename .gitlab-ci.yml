@@ -6,7 +6,8 @@ variables:
 
 workspace-validate:
   stage: validate
-  image: alpine:3.21
+  # Docker Official Image mirror avoids Docker Hub anonymous pull limits.
+  image: public.ecr.aws/docker/library/alpine:3.21
   before_script:
     - apk add --no-cache bash git
   script:
