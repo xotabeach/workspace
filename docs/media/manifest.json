@@ -1,0 +1,168 @@
+{
+  "captured_on": "2026-12-15",
+  "timezone": "Europe/Moscow",
+  "app_version": "0.4.3+38",
+  "package": "com.crimeatravel.tourism_mobile",
+  "apk_sha256": "579bc0132f4fd2b02b7706a656f556bf8e207a4baad31217bbfbf28696797987",
+  "mobile_commit": "cad0f5ff6a00bde656bead0768242023b6ea193d",
+  "environment": "Android 15 / API35 emulator, release APK, production catalog, 1080x2400",
+  "preparation": "Screenshots resized to 480px wide and encoded JPEG; continuous device screenrecord converted to GIF at 8fps / 320px / 128colors. No compositing, UI replacement or pixel retouching.",
+  "assets": [
+    {
+      "file": "routes-043.jpg",
+      "kind": "screenshot",
+      "title": "Каталог маршрутов",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "baf69116ae078b4bb4073370131732d4af56d111bed883e54afb82739bdb3079",
+      "sha256": "3f02f09b96dc4db15f75eab2e35fb8f89e2832ea4d453a617f91b23d6cddec92",
+      "bytes": 98134
+    },
+    {
+      "file": "places-043.jpg",
+      "kind": "screenshot",
+      "title": "Локации",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "5d9bc27adc7f7c647327a7d1336d20aaa557216e26fd2521543a7acae6c046c4",
+      "sha256": "8f8bf94e35256cd472e4f825f2df59125c844d3bd463105b7db76c7aa7f102f4",
+      "bytes": 101735
+    },
+    {
+      "file": "match-043.jpg",
+      "kind": "screenshot",
+      "title": "Подбор по параметрам",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "4896bfb449dca6d39a3183456fe546c4abfc2d965744c371af2223259fd85d1d",
+      "sha256": "ce991720a847a09d99234b838f8d1a85c7c8e334ec4ca9b6da46de68c3b94e54",
+      "bytes": 88749
+    },
+    {
+      "file": "ai-043.jpg",
+      "kind": "screenshot",
+      "title": "Стартовый экран ИИ",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "7b60df7ed6c06ceae8887f29116fcbef05dc55ca0edf99fa49cb52fdb93f81cf",
+      "sha256": "b0e964d7bf0ee7c22608a2daf3cead5a1b1eb723f4b54f13ccfbe76745557b31",
+      "bytes": 64437
+    },
+    {
+      "file": "route-043.jpg",
+      "kind": "screenshot",
+      "title": "Описание маршрута",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "8a14302d181b43dfdefca1d037356e9c402744285040b36da004407b72d3cc11",
+      "sha256": "d7ebc91ad6866dc097e9a452022b9a446a7b8573bb60f70d45a5400680247b47",
+      "bytes": 87264
+    },
+    {
+      "file": "route-map-043.jpg",
+      "kind": "screenshot",
+      "title": "Карта маршрута",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "6a1c7c5308328292243428c62968f2f1afef63e192de081ebfbb0ed54d581a62",
+      "sha256": "594607f89e0252b7e35b108b75b6cdd8112b4c38a380c6361c3817ef78b7f53c",
+      "bytes": 62360
+    },
+    {
+      "file": "achievements-043.jpg",
+      "kind": "screenshot",
+      "title": "Полученные достижения",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "8b9dfb33077eec3f3a57b92dcd02a52e6de84f581a21c441eedbe1356250efb8",
+      "sha256": "77584f39a3ca8edc49f2d0066260f2c1ec5648b57bcb8cd1bb83d15113acca14",
+      "bytes": 64096
+    },
+    {
+      "file": "character-043.jpg",
+      "kind": "screenshot",
+      "title": "Мой персонаж",
+      "source_dimensions": [
+        1080,
+        2400
+      ],
+      "dimensions": [
+        480,
+        1067
+      ],
+      "source_sha256": "73033d7b3c4b2e56be7f6f235c86c8c9685019a9f42f6092acd7fe374e9a2ee8",
+      "sha256": "78e4894d28e26fd922f1f0a2b3f4f0f718370a56cb80d3f04b439b8019770a7a",
+      "bytes": 80832
+    },
+    {
+      "file": "catalog-flow-043.gif",
+      "kind": "screenrecord-gif",
+      "title": "Каталог и описание маршрута",
+      "dimensions": [
+        320,
+        711
+      ],
+      "frames": 64,
+      "duration_ms": 8010,
+      "source_sha256": "1ea68e752f8e3fbb3457aa0d5861d70084c6b8081c7596566da8d1bce1221568",
+      "sha256": "1fb379b990106e8344b5368883d7d650203b44163fd40878b42dea7365342521",
+      "bytes": 483649
+    },
+    {
+      "file": "character-flow-043.gif",
+      "kind": "screenrecord-gif",
+      "title": "Просмотр одежды и шапок персонажа",
+      "dimensions": [
+        320,
+        711
+      ],
+      "frames": 73,
+      "duration_ms": 9130,
+      "source_sha256": "08ed614b957f1d557b2276ea77d9de634151099322f31c06e5602f116ea356f8",
+      "sha256": "3248c084aa07499474b4c9d338e08b1c88f0ddaa5de73d7e4179532a7ab3cec7",
+      "bytes": 1292114
+    }
+  ]
+}
