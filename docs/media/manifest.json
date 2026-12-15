@@ -6,8 +6,29 @@
   "apk_sha256": "579bc0132f4fd2b02b7706a656f556bf8e207a4baad31217bbfbf28696797987",
   "mobile_commit": "cad0f5ff6a00bde656bead0768242023b6ea193d",
   "environment": "Android 15 / API35 emulator, release APK, production catalog, 1080x2400",
-  "preparation": "Screenshots resized to 480px wide and encoded JPEG; continuous device screenrecord converted to GIF at 8fps / 320px / 128colors. No compositing, UI replacement or pixel retouching.",
+  "preparation": "Screenshots resized to 480px wide and encoded JPEG. Continuous screenrecord converted to GIF: catalogue/character 8fps, 320px, 128 colors; preloader 16fps, 320px, 192 colors, continuous 3.1–6.1s source segment only. No compositing, UI replacement, speed changes or pixel retouching.",
   "assets": [
+    {
+      "file": "preloader-043.gif",
+      "kind": "screenrecord-gif",
+      "title": "Новый прелоадер: зимний рассвет и появление логотипа",
+      "dimensions": [
+        320,
+        711
+      ],
+      "frames": 48,
+      "duration_ms": 3000,
+      "fps": 16,
+      "palette_colors": 192,
+      "source_sha256": "4d4e46e138717249355c7b6fa32838c83bfec061410d1fddbe6ff6a16729ffbb",
+      "sha256": "aac98ba55359f12738f7619ca0238313eb696abaedc5df673c00698762b027d8",
+      "bytes": 673332,
+      "source_segment_seconds": {
+        "start": 3.1,
+        "end": 6.1
+      },
+      "capture": "Cold process launch; only one continuous preloader segment retained; no speed change, no launcher/native splash/home screen frames."
+    },
     {
       "file": "routes-043.jpg",
       "kind": "screenshot",
